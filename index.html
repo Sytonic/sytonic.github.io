@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sytonic</title>
+  <link rel="icon" type="image/png" href="favicon/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Sytonic">
+  <style>
+    :root {
+      color-scheme: light dark;
+
+      --page-bg: light-dark(#fff, rgb(10, 10, 10));
+      --page-text: light-dark(#22436f, #e0e6f7);
+
+      --container-bg: light-dark(rgba(255, 255, 255, 0.75), rgba(30, 30, 30, 0));
+      --container-shadow: light-dark(rgba(204, 204, 204, 0.5), rgba(0, 0, 0, 0.5));
+
+      --color-footer-bg: light-dark(rgba(255, 255, 255, 0.75), rgba(17, 25, 40, 0.75));
+      --color-border: light-dark(rgba(209, 213, 219, 0.3), rgba(255, 255, 255, 0.125));
+      --color-footer-text: light-dark(#000000, #ffffff);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background-color: var(--page-bg);
+      color: var(--page-text);
+    }
+
+    .wrapper {
+      position: relative;
+      width: calc(100% - 2rem);
+      max-width: 500px;
+      animation: fadeIn 1s ease;
+    }
+
+    .placeholder-container {
+      padding: 2rem;
+      background-color: var(--container-bg);
+      box-shadow: 0 0 10px var(--container-shadow);
+    }
+
+    .logo {
+      font-family: Arial, sans-serif;
+      font-size: 2.5rem;
+      font-weight: 900;
+      transition: color 0.3s ease;
+    }
+
+    .blue-gradient {
+      background: linear-gradient(to bottom, #4a90e2 10%, #357ab7 30%, #305f72 70%, #20425d 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .yellow-gradient {
+      background: linear-gradient(to bottom, #fff176 10%, #fbc02d 30%, #f57c00 70%, #bf5700 100%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      padding: 1rem 0;
+      text-align: center;
+      color: var(--color-footer-text);
+      border-top: 1px solid var(--color-border);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(-20%);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrapper">
+    <div class="placeholder-container">
+      <div class="logo" aria-label="Sytonic Logo">
+        <span class="yellow-gradient">S</span>
+        <span class="blue-gradient">Y</span>
+        <span class="yellow-gradient">T</span>
+        <span class="blue-gradient">O</span>
+        <span class="yellow-gradient">N</span>
+        <span class="blue-gradient">I</span>
+        <span class="yellow-gradient">C</span>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <script>document.querySelector('footer').innerHTML = `&copy; ${new Date().getFullYear()} Sytonic`;</script>
+  </footer>
+</body>
+</html>
